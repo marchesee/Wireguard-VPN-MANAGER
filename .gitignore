@@ -1,0 +1,11 @@
+*.key
+*.conf
+*.backup
+*.log
+*.pcap
+*.pcapng
+*.pdf
+*.docx
+__pycache__/
+.DS_Store
+*backup*.py
